@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+:root {
+  --font-inter: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+  --font-manrope: "Manrope", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+  --font-jakarta: "Plus Jakarta Sans", "Manrope", system-ui, sans-serif;
+
+  --bg-primary: #090909;
+  --bg-secondary: #101010;
+  --bg-card: #141414;
+  --bg-elevated: #1B1B1B;
+
+  --text-primary: #F8F8F8;
+  --text-secondary: #A3A3A3;
+
+  --yellow-primary: #F9C74F;
+  --yellow-pastel: #FBE0A0;
+  --yellow-warm: #F8C76B;
+  --yellow-golden: #F5BE48;
+  --yellow-honey: #F4BC62;
+  --yellow-creamy: #F7E2BC;
+  --yellow-lemon: #F8E89C;
+
+  --border-subtle: rgba(248, 248, 248, 0.08);
+  --border-yellow: rgba(249, 199, 79, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: #090909;
+  color: #F8F8F8;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #090909;
+  color: #F8F8F8;
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-manrope), var(--font-jakarta), system-ui, sans-serif;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090909;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #242424;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #F9C74F;
+}
+
+/* Hide horizontal scrollbar for content rows */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle ambient butter-yellow sphere animation (Homepage only) */
+@keyframes floatSphere1 {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(6vw, 4vh, 0) scale(1.08);
+  }
+  66% {
+    transform: translate3d(-4vw, 8vh, 0) scale(0.95);
+  }
+}
+
+@keyframes floatSphere2 {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-7vw, -5vh, 0) scale(1.1);
+  }
+}
+
+.ambient-sphere-1 {
+  animation: floatSphere1 28s ease-in-out infinite;
+  will-change: transform;
+}
+
+.ambient-sphere-2 {
+  animation: floatSphere2 34s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ambient-sphere-1,
+  .ambient-sphere-2 {
+    animation: none;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Safe area support for mobile */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

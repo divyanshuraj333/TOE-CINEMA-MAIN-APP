@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="960" viewBox="0 0 540 960">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1C100C"/>
+      <stop offset="100%" stop-color="#472017"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F8C76B" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#F8C76B" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#1C100C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vignette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090909" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#090909" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+  <rect width="540" height="960" fill="url(#bg)"/>
+  <circle cx="270" cy="422.4" r="129.6" fill="url(#glow)" opacity="0.9"/>
+             <circle cx="270" cy="422.4" r="102.6" fill="none" stroke="#F8C76B" stroke-width="1.5" opacity="0.5"/>
+  <rect width="540" height="960" fill="url(#vignette)"/>
+  <text x="270" y="748.8000000000001" text-anchor="middle" fill="#F8F8F8" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="35" letter-spacing="4">EMBER ORBIT</text>
+  <text x="270" y="816" text-anchor="middle" fill="#F8C76B" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="12" letter-spacing="5">ACTION & ADVENTURE</text>
+</svg>
